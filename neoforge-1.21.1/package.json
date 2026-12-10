@@ -1,0 +1,19 @@
+{
+  "name": "mc-god",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Claude the God — NeoForge 21.1 / MC 1.21.1 fake-player bridge bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "postinstall": "node patches/apply.js"
+  },
+  "dependencies": {
+    "minecraft-protocol": "github:Pix3lPirat3/node-minecraft-protocol#fix/custom-protocol-isolation",
+    "minecraft-protocol-forge": "github:Pix3lPirat3/node-minecraft-protocol-forge#feat/forge-compat-matrix",
+    "mineflayer": "^4.39.0"
+  },
+  "overrides": {
+    "minecraft-protocol": "github:Pix3lPirat3/node-minecraft-protocol#fix/custom-protocol-isolation"
+  }
+}
